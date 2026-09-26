@@ -1,70 +1,135 @@
-# Expense Tracker API
+# 💰 Expense Tracker
 
-A RESTful Expense Tracker API built using Spring Boot, Spring Data JPA, and MySQL.
+A full-stack Expense Tracker application built using **Java, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, and JavaScript**.
 
-## Features
+The application allows users to add, view, update, delete, and filter expenses through a RESTful backend API and a web-based frontend.
 
-- Create an expense
+---
+
+## 🚀 Features
+
+### Expense Management
+
+- Add a new expense
 - View all expenses
-- View expense by ID
-- Update an expense
+- View an expense by ID
+- Update an existing expense
 - Delete an expense
 - Filter expenses by category
+
+### Expense Analytics
+
 - Calculate total expenses
 - Calculate monthly expenses
+- Select a specific month and year for monthly expense calculation
 
-## Tech Stack
+### Frontend
+
+- Responsive dashboard-style interface
+- Add Expense form
+- Expense listing
+- Category filtering
+- Edit and Delete actions
+- Total expense display
+- Monthly expense calculation
+- Responsive design
+
+---
+
+## 🛠️ Technologies Used
+
+### Backend
 
 - Java
 - Spring Boot
 - Spring Data JPA
 - Hibernate
-- MySQL
+- REST API
 - Maven
+
+### Database
+
+- MySQL
+
+### Frontend
+
+- HTML5
+- CSS3
+- JavaScript
+- Fetch API
+
+### Tools
+
+- IntelliJ IDEA
+- VS Code
 - Postman
+- Git
+- GitHub
 
-## Project Architecture
+---
 
-Controller → Service → Repository → MySQL
+## 🏗️ Project Architecture
 
-## API Endpoints
+The project follows a layered architecture:
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/api/expenses` | Create expense |
-| GET | `/api/expenses` | Get all expenses |
-| GET | `/api/expenses/{id}` | Get expense by ID |
-| PUT | `/api/expenses/{id}` | Update expense |
-| DELETE | `/api/expenses/{id}` | Delete expense |
-| GET | `/api/expenses/category/{category}` | Get expenses by category |
-| GET | `/api/expenses/total` | Calculate total expenses |
-| GET | `/api/expenses/monthly-total?year=2026&month=8` | Calculate monthly expenses |
+```text
+Frontend
+   │
+   │ HTTP Requests
+   ▼
+JavaScript Fetch API
+   │
+   ▼
+Spring Boot REST API
+   │
+   ▼
+Controller Layer
+   │
+   ▼
+Service Layer
+   │
+   ▼
+Repository Layer
+   │
+   ▼
+MySQL Database
 
-## Database
+## 📁 Project Structure
 
-Database name:
-
-`expense_tracker`
-
-Table:
-
-`expenses`
-
-## How to Run
-
-1. Clone the repository.
-2. Create a MySQL database named `expense_tracker`.
-3. Configure MySQL username and password in `application.properties`.
-4. Run the Spring Boot application.
-5. Test the APIs using Postman.
-
-## Example Request
-
-```json
-{
-    "title": "Lunch",
-    "amount": 250,
-    "category": "FOOD",
-    "date": "2026-08-15",
-    "description": "Lunch at college"
-}
+```text
+expense-tracker-api/
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/example/expense_tracker/
+│   │   │       ├── controller/
+│   │   │       │   └── ExpenseController.java
+│   │   │       │
+│   │   │       ├── entity/
+│   │   │       │   └── Expense.java
+│   │   │       │
+│   │   │       ├── repository/
+│   │   │       │   └── ExpenseRepository.java
+│   │   │       │
+│   │   │       ├── service/
+│   │   │       │   └── ExpenseService.java
+│   │   │       │
+│   │   │       └── ExpenseTrackerApplication.java
+│   │   │
+│   │   └── resources/
+│   │       ├── application.properties
+│   │       └── application-example.properties
+│   │
+│   └── test/
+│
+├── .gitignore
+├── README.md
+├── pom.xml
+├── mvnw
+└── mvnw.cmd
